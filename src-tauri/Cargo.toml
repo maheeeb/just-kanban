@@ -1,0 +1,20 @@
+[package]
+name = "just-kanban"
+version = "0.1.0"
+description = "A lightweight local-first Kanban app"
+authors = ["Just Kanban"]
+edition = "2021"
+
+[lib]
+name = "just_kanban_lib"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[[bin]]
+name = "just-kanban"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2" }
+
+[dependencies]
+tauri = { version = "2" }
